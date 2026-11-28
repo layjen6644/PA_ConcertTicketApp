@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Layla Jenkins Ticket App</string>
+    <string name="txt_title1">Concert Ticket Hub</string>
+    <string name="txt_event">Select Event:</string>
+    <string name="txt_title2">Enter number of tickets:</string>
+    <string name="btn_cost">Calculate Cost</string>
+    <string name="hint">Number of Tickets</string>
+    <string name="img_description">Event Image</string>
+    <string-array name="strarr_events">
+        <item>Pop Music Festival - $49.99 per ticket</item>
+        <item>Jazz Music Festival - $45.99 per ticket</item>
+        <item>Country Music Festival - $42.99 per ticket</item>
+    </string-array>
+</resources>
